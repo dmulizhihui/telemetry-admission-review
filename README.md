@@ -6,7 +6,7 @@ A robotics operator sees a green gateway status and needs to know whether a sens
 
 ## Official entry and accessible demo
 
-**Website results on 25 December 2026.** The first 15 admitted items appeared individually in My submissions. Another eight items cover maintenance and instrument faults. Seven of those passed admission, one was marked off intent and is excluded. Across both sets, 22 of 28 items passed admission. These counts track material checks only. They do not establish final judging, activation or rewards. Each panel in the official entry form identifies a separate row under this one project.
+**First two website submissions, 25 December 2026.** The first 15 admitted items appeared individually in My submissions. Another eight items cover maintenance and instrument faults. Seven of those passed admission, one was marked off intent and is excluded. Across both sets, 22 of 28 items passed admission. These counts track material checks only. They do not establish final judging, activation or rewards. Each panel in the official entry form identifies a separate row under this one project.
 
 | Website batch, UTC | Stored | Admitted | Awaiting review | Off intent |
 | --- | ---: | ---: | ---: | ---: |
@@ -36,9 +36,19 @@ python3 -m unittest -v
 
 The second toy demo in [corroboration.py](corroboration.py) expects two independent verified instruments. A repeated packet gives one vote. A second instrument whose age equals the limit raises the count to two. A conflicting value at the same device timestamp drops the count to one again. This rule is specific to the demo. Each simulated device has one clock and at most one true value per timestamp. Authentication is an input verdict.
 
-The 19 public tests include every ordering of two four-message traces. In one, stale evidence cannot mask a new conflict. In the other, a more recent unambiguous reading restores the vote. These examples use separate inputs from the protected pool. For each new private case, I checked the expected decision, a plausible wrong alternative and a changed condition with a different outcome.
+The original 19 public tests include every ordering of two four-message traces. In one, stale evidence cannot mask a new conflict. In the other, a more recent unambiguous reading restores the vote. These examples use separate inputs from the protected pool. For each new private case, I checked the expected decision, a plausible wrong alternative and a changed condition with a different outcome.
 
 All website data was AI-assisted, original and declared synthetic. Synthetic items have unverified source provenance under the protocol. Platform admission is a separate determination. No real hardware, sensitive data or external model service was needed for the local checks. No payment was sent. The website totals are a dated observation of the portal, separate from the original snapshot verified by review.py.
+
+## Event-time evidence for the additional batches
+
+The original 22 were individually listed in My submissions and subsequently marked eligible in the material registry. New submissions use the same website identity. Their individual row IDs and admission batches appear in the private review panels. Treat the first table as a snapshot of the first two submissions only.
+
+Run `python3 replay.py` for a separate, offline logistics fixture with device position in whole millimetres. At tick 13, the latest position is outside the permitted band. Late history and retransmission at ticks 14 and 15 cannot make it valid. A correction first known at tick 16 changes the decision. Repeating it at tick 18 cannot make it fresh. The raw value, acquisition time, time known to the observer and version are separate facts.
+
+[Seven additional tests](test_replay.py) cover freshness bounds, consistent identity, delivery cutoffs, missing evidence and correction order. One check tries all 120 storage permutations of five messages at four cutoffs. The answer may change with the information available at a cutoff. It must be independent of the order of rows in the log. The examples are synthetic, use one clock and rely on supplied verification verdicts. They do not query a physical device.
+
+The new private contributions also use controlled measurement fixtures. I independently calculated the decisive condition for each candidate, checked that changing a relevant input changes the expected answer and paired the reference with a plausible error. The public tests illustrate this method on unrelated inputs. They do not establish which protected items will make it into a scorecard.
 
 ## Earlier development evidence
 
