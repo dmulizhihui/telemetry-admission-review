@@ -4,7 +4,35 @@
 
 A robotics operator sees a green gateway status and needs to know whether a sensor reading is fit for use. Data delivery, freshness, calibration and the device verification verdict can disagree. This contribution separates those questions in synthetic telemetry scenarios. No equipment or live customer data was used.
 
-## Accessible walkthrough
+## Official entry and accessible demo
+
+**Website submission set, 25 December 2026.** In Anjoman's email-linked account I contributed a separate set of 20 synthetic items. The portal marked 15 admitted and held 5 for review. Only the 15 admitted items are selected in the competition form. Each checkbox opens a separate evidence panel, so the panels refer to one shared project. Count each row once. These are new items, disjoint from the earlier off-chain development set documented below.
+
+| Website batch, UTC | Stored | Admitted | Awaiting review |
+| --- | ---: | ---: | ---: |
+| 04:32:32 | 1 | 1 | 0 |
+| 04:35:22 | 6 | 5 | 1 |
+| 04:37:22 | 7 | 4 | 3 |
+| 04:38:26 | 6 | 5 | 1 |
+
+**Try the reasoning in under three minutes.** Run the following with Python 3.10 or newer in this directory. Everything in this demo works offline. The toy reading is independent of the private items.
+
+```sh
+python3 walkthrough.py
+python3 routing.py
+python3 -m unittest -v
+```
+
+1. The toy value 6.75 with uncertainty 0.05 first passes. The next three changes independently break freshness, leave device verification unknown, or widen the possible value beyond the calibrated interval. The decision trace distinguishes an unknown verdict from an explicit failure. This example is a teaching aid, not a universal policy. The private cases each specify their own rules.
+2. Follow the [four MCP calls](mcp-routing.json). Searching telemetry identified several competing definitions. The sensor route requires sensor and metric. The facility route instead requires facility. The sensor route matched the supplied instrument observations. Its published judgment schema and active ranking justified targeting this pool. The final call found three ranked providers at epoch 270. Times are measured locally for free discovery. These calls did not purchase inference. The log retains selected result fields, plus SHA-256 digests of the original response text, with no secrets or protected rows.
+3. Tests include 1,296 combinations using an integer oracle against decimal arithmetic in the toy checker. Other tests exercise mismatched routes, invalid inputs, negative uncertainty, missing evidence and incorrect accounting. To repeat the live schema check, follow the MCP instructions below. The organiser can inspect the selected IDs through the protected evaluation pool.
+
+All website data was AI-assisted, original and declared synthetic. Synthetic items have unverified source provenance under the protocol. Platform admission is a separate determination. No real hardware, sensitive data or external model service was needed for the local checks. No payment was sent. The website totals are a dated observation of the portal, separate from the original snapshot verified by review.py.
+
+## Earlier development evidence
+
+The following 18 items belong to the separate script-based contributor identity recorded on the [original GitHub review](https://github.com/telegraphprotocol/bounties/issues/199#issuecomment-8055728722). They are linked for provenance only, excluded from the website totals and never resubmitted. The commands below check that earlier set.
+
 
 **1. Inspect the network contract.** I ran the official Telegraph MCP 2.4.4 server over stdio and called `telegraph_intent` for `SENSOR_TELEMETRY_VERIFY_GENERAL`. [Captured request and selected response fields](mcp.json) show a judgment intent with two required parameters, a numeric value and an observation timestamp. The recorded schema call took 1,817 ms. This established the evaluation path and exposed why generic numerical answers alone can be insufficient. The free metadata call did not buy a miner answer.
 

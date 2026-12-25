@@ -1,0 +1,202 @@
+[
+  {
+    "when": "2026-12-25T04:33:54.185504+00:00",
+    "endpoint": "https://devnode.telegraphprotocol.com",
+    "method": "tools/call",
+    "client": "sensor-row-check/1.1.0",
+    "server": {
+      "name": "telegraph",
+      "title": "Telegraph Protocol",
+      "version": "2.4.4",
+      "websiteUrl": "https://anjoman.ai"
+    },
+    "request": {
+      "name": "telegraph_find_intents",
+      "arguments": {
+        "search": "telemetry",
+        "limit": 4
+      }
+    },
+    "elapsed_ms": 2407,
+    "raw_utf8_sha256": "d3d6113a6023178f358df6915d35be325dec53f655280739850ab6c9a741bc25",
+    "selection": [
+      {
+        "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+        "miners": 26
+      },
+      {
+        "intent": "VESSEL_TELEMETRY_VERIFY_GENERAL",
+        "miners": 22
+      },
+      {
+        "intent": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+        "miners": 15
+      },
+      {
+        "intent": "SHIPMENT_DELAY_RISK_GENERAL",
+        "miners": 22
+      }
+    ]
+  },
+  {
+    "when": "2026-12-25T04:33:55.371909+00:00",
+    "endpoint": "https://devnode.telegraphprotocol.com",
+    "method": "tools/call",
+    "client": "sensor-row-check/1.1.0",
+    "server": {
+      "name": "telegraph",
+      "title": "Telegraph Protocol",
+      "version": "2.4.4",
+      "websiteUrl": "https://anjoman.ai"
+    },
+    "request": {
+      "name": "telegraph_intent",
+      "arguments": {
+        "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL"
+      }
+    },
+    "elapsed_ms": 1186,
+    "raw_utf8_sha256": "45b7a90c4ca58c7f4f99684c036e2f20f5f16a09e422ace70ee6740e9621addd",
+    "selection": {
+      "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "miners": 26,
+      "kind": "judgment",
+      "params": [
+        {
+          "name": "sensor",
+          "type": "string",
+          "required": true,
+          "description": "Sensor or device"
+        },
+        {
+          "name": "metric",
+          "type": "string",
+          "required": true,
+          "description": "Quantity to read"
+        }
+      ],
+      "answer_fields": [
+        {
+          "name": "sensor",
+          "type": "string",
+          "description": "The sensor or device"
+        },
+        {
+          "name": "metric",
+          "type": "string",
+          "description": "The quantity measured"
+        },
+        {
+          "name": "value",
+          "type": "number",
+          "unit": "the sensor's unit",
+          "description": "The measured value"
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "description": "Unit of the measured value"
+        },
+        {
+          "name": "observed_at",
+          "type": "datetime",
+          "description": "Time of the reading"
+        }
+      ]
+    }
+  },
+  {
+    "when": "2026-12-25T04:33:55.772564+00:00",
+    "endpoint": "https://devnode.telegraphprotocol.com",
+    "method": "tools/call",
+    "client": "sensor-row-check/1.1.0",
+    "server": {
+      "name": "telegraph",
+      "title": "Telegraph Protocol",
+      "version": "2.4.4",
+      "websiteUrl": "https://anjoman.ai"
+    },
+    "request": {
+      "name": "telegraph_intent",
+      "arguments": {
+        "intent": "DATACENTER_TELEMETRY_VERIFY_GENERAL"
+      }
+    },
+    "elapsed_ms": 400,
+    "raw_utf8_sha256": "40f3987f716061b746ce59f14c0291b3a461fc0817ce9c6eb4f96f8a0310a333",
+    "selection": {
+      "intent": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+      "miners": 15,
+      "kind": "judgment",
+      "params": [
+        {
+          "name": "facility",
+          "type": "string",
+          "required": true,
+          "description": "Data centre, rack or device"
+        }
+      ],
+      "answer_fields": [
+        {
+          "name": "facility",
+          "type": "string",
+          "description": "The data centre, rack or device"
+        },
+        {
+          "name": "power_kw",
+          "type": "number",
+          "unit": "kW",
+          "description": "Power draw, kW"
+        },
+        {
+          "name": "temperature_c",
+          "type": "number",
+          "unit": "degrees Celsius",
+          "description": "Temperature, degrees Celsius"
+        },
+        {
+          "name": "pue",
+          "type": "number",
+          "unit": "ratio",
+          "description": "Power usage effectiveness"
+        },
+        {
+          "name": "observed_at",
+          "type": "datetime",
+          "description": "Time of the reading"
+        }
+      ]
+    }
+  },
+  {
+    "when": "2026-12-25T04:33:56.214685+00:00",
+    "endpoint": "https://devnode.telegraphprotocol.com",
+    "method": "tools/call",
+    "client": "sensor-row-check/1.1.0",
+    "server": {
+      "name": "telegraph",
+      "title": "Telegraph Protocol",
+      "version": "2.4.4",
+      "websiteUrl": "https://anjoman.ai"
+    },
+    "request": {
+      "name": "telegraph_ranking",
+      "arguments": {
+        "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+        "limit": 3
+      }
+    },
+    "elapsed_ms": 441,
+    "raw_utf8_sha256": "fa240fcfd581e8d2a10709a686a71589ddf41dfa3b4366172a2f49e7f7bc9f71",
+    "selection": {
+      "epoch": 270,
+      "ranks": {
+        "SENSOR_TELEMETRY_VERIFY_GENERAL": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  }
+]
