@@ -1,0 +1,159 @@
+{
+  "submitter": "0x3abd4d90050a446744232ff8497ad5a14437d09f",
+  "count": 18,
+  "rows": [
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "77db61a90b6bac137763155420566537cd628310405ec4470236ffbdfde460bd",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.230913Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "2a0feffb83be90e16dbb06aa4f31a9fa5099cf134e7c59699a7d17765ff03fc3",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.229487Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "ea9ed11a380e2653b5e622bf974c25c50850d07d957bbf34b382b8bda995da29",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.22784Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "d5eaba8fe9e062fe4bf70552682991a4b37146b1bb4cb175cf9054f5a0cb6dcc",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.226362Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "e939309d9853eca1dab34edbc14a400c54747b244fe6ed7fe6689f565bda9839",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.224157Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "1b1e99c0d80ca609e0bbcfad96618f35f805081f40cb6c8a8fb8448c575159a3",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.22263Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "fc864c3df2c49111204891c57711462d6b27b80d7734daf64c31725b58339daf",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:16:10.220871Z",
+      "updated_at": "2026-12-25T04:16:20.39372Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "3599accf9a59a17cabae286a5245c9a615b03bbbb0c13c9c7c854832b2978d6e",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:15:08.48544Z",
+      "updated_at": "2026-12-25T04:15:13.114597Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "6a2d9fe44fe231272150be04274e533d80e2c127ad1b22a4fa99cff70d9e49fa",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.548054Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "6d68bf89793be0f4160aff39697f0bc4a85dd20e6284a26fc5bb74d9aaeeb6dd",
+      "status": "admitted",
+      "created_at": "2026-12-25T04:13:55.546609Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "47670cfa09d9ab6c3faf04e827618f6a35c865e11b77839b1e23f18c12789519",
+      "status": "rejected",
+      "reason_code": "off_intent",
+      "created_at": "2026-12-25T04:13:55.545456Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "8bb299bd68ee5b2d642df83045eaab3d1027ec06933cd54c2339dcdab75ab339",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.544062Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "1414385e4f2f41ec4c922b25c854766098235ed5cdf789758df5467f139b26b4",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.542703Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "3c09d5e59646b96d8d5f4451a4e2ff3cb0dc963433eef0f7b06e6047fa23321c",
+      "status": "rejected",
+      "reason_code": "off_intent",
+      "created_at": "2026-12-25T04:13:55.541168Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "f10d99aef9953832a882e73e51c6d831b5cd8b8bcc997dbe1509b28931e663e6",
+      "status": "rejected",
+      "reason_code": "off_intent",
+      "created_at": "2026-12-25T04:13:55.539914Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "935a1c18bc755c2aeec38d769d0e37e88effa538fdf91da73f8568bdba157137",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.538446Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "c18e8b17a628d3109f8eff776c067efe024252df6f93755305f272f2d03da7c1",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.537098Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "row_hash": "eb2c6f7d23ce82d1f75d3dfc55af7b0b3bfc6b359d38735252b6205724115308",
+      "status": "quarantine",
+      "reason_code": "needs_review",
+      "created_at": "2026-12-25T04:13:55.535148Z",
+      "updated_at": "2026-12-25T04:14:10.544703Z",
+      "provenance_class": "unverified"
+    }
+  ]
+}

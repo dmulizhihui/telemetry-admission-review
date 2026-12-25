@@ -1,0 +1,66 @@
+{
+  "when": "2026-12-25T04:07:35.668073+00:00",
+  "endpoint": "https://devnode.telegraphprotocol.com",
+  "method": "tools/call",
+  "client": "sensor-row-check/1.0.0",
+  "server": {
+    "name": "telegraph",
+    "title": "Telegraph Protocol",
+    "version": "2.4.4",
+    "websiteUrl": "https://anjoman.ai"
+  },
+  "request": {
+    "name": "telegraph_intent",
+    "arguments": {
+      "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL"
+    }
+  },
+  "elapsed_ms": 1817,
+  "result": {
+    "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+    "kind": "judgment",
+    "miners": 26,
+    "params": [
+      {
+        "name": "sensor",
+        "type": "string",
+        "required": true,
+        "description": "Sensor or device"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "required": true,
+        "description": "Quantity to read"
+      }
+    ],
+    "answer_fields": [
+      {
+        "name": "sensor",
+        "type": "string",
+        "description": "The sensor or device"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "description": "The quantity measured"
+      },
+      {
+        "name": "value",
+        "type": "number",
+        "unit": "the sensor's unit",
+        "description": "The measured value"
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "description": "Unit of the measured value"
+      },
+      {
+        "name": "observed_at",
+        "type": "datetime",
+        "description": "Time of the reading"
+      }
+    ]
+  }
+}
