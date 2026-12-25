@@ -6,19 +6,24 @@ A robotics operator sees a green gateway status and needs to know whether a sens
 
 ## Official entry and accessible demo
 
-**Website submission set, 25 December 2026.** In Anjoman's email-linked account I contributed a separate set of 20 synthetic items. The portal marked 15 admitted and held 5 for review. Only the 15 admitted items are selected in the competition form. Each checkbox opens a separate evidence panel, so the panels refer to one shared project. Count each row once. These are new items, disjoint from the earlier off-chain development set documented below.
+**Website results on 25 December 2026.** The first 15 admitted items appeared individually in My submissions. Another eight items cover maintenance and instrument faults. Seven of those passed admission, one was marked off intent and is excluded. Across both sets, 22 of 28 items passed admission. These counts track material checks only. They do not establish final judging, activation or rewards. Each panel in the official entry form identifies a separate row under this one project.
 
-| Website batch, UTC | Stored | Admitted | Awaiting review |
-| --- | ---: | ---: | ---: |
-| 04:32:32 | 1 | 1 | 0 |
-| 04:35:22 | 6 | 5 | 1 |
-| 04:37:22 | 7 | 4 | 3 |
-| 04:38:26 | 6 | 5 | 1 |
+| Website batch, UTC | Stored | Admitted | Awaiting review | Off intent |
+| --- | ---: | ---: | ---: | ---: |
+| 04:32:32 | 1 | 1 | 0 | 0 |
+| 04:35:22 | 6 | 5 | 1 | 0 |
+| 04:37:22 | 7 | 4 | 3 | 0 |
+| 04:38:26 | 6 | 5 | 1 | 0 |
+| 04:47:26 | 1 | 1 | 0 | 0 |
+| 04:48:10 | 3 | 2 | 0 | 1 |
+| 04:49:10 | 4 | 4 | 0 | 0 |
+| Total | 28 | 22 | 5 | 1 |
 
 **Try the reasoning in under three minutes.** Run the following with Python 3.10 or newer in this directory. Everything in this demo works offline. The toy reading is independent of the private items.
 
 ```sh
 python3 walkthrough.py
+python3 corroboration.py
 python3 routing.py
 python3 -m unittest -v
 ```
@@ -26,6 +31,12 @@ python3 -m unittest -v
 1. The toy value 6.75 with uncertainty 0.05 first passes. The next three changes independently break freshness, leave device verification unknown, or widen the possible value beyond the calibrated interval. The decision trace distinguishes an unknown verdict from an explicit failure. This example is a teaching aid, not a universal policy. The private cases each specify their own rules.
 2. Follow the [four MCP calls](mcp-routing.json). Searching telemetry identified several competing definitions. The sensor route requires sensor and metric. The facility route instead requires facility. The sensor route matched the supplied instrument observations. Its published judgment schema and active ranking justified targeting this pool. The final call found three ranked providers at epoch 270. Times are measured locally for free discovery. These calls did not purchase inference. The log retains selected result fields, plus SHA-256 digests of the original response text, with no secrets or protected rows.
 3. Tests include 1,296 combinations using an integer oracle against decimal arithmetic in the toy checker. Other tests exercise mismatched routes, invalid inputs, negative uncertainty, missing evidence and incorrect accounting. To repeat the live schema check, follow the MCP instructions below. The organiser can inspect the selected IDs through the protected evaluation pool.
+
+### Does receiving more packets make the evidence stronger?
+
+The second toy demo in [corroboration.py](corroboration.py) expects two independent verified instruments. A repeated packet gives one vote. A second instrument whose age equals the limit raises the count to two. A conflicting value at the same device timestamp drops the count to one again. This rule is specific to the demo. Each simulated device has one clock and at most one true value per timestamp. Authentication is an input verdict.
+
+The 19 public tests include every ordering of two four-message traces. In one, stale evidence cannot mask a new conflict. In the other, a more recent unambiguous reading restores the vote. These examples use separate inputs from the protected pool. For each new private case, I checked the expected decision, a plausible wrong alternative and a changed condition with a different outcome.
 
 All website data was AI-assisted, original and declared synthetic. Synthetic items have unverified source provenance under the protocol. Platform admission is a separate determination. No real hardware, sensitive data or external model service was needed for the local checks. No payment was sent. The website totals are a dated observation of the portal, separate from the original snapshot verified by review.py.
 
